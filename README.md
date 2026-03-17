@@ -2,6 +2,12 @@
 Desarrollado por STACK0VERKILL · v2.2 HuellaDoc es una aplicación de escritorio para Windows que permite marcar, rastrear y proteger documentos mediante técnicas de fingerprinting invisible. Está diseñada para identificar quién filtró un documento, verificar si fue modificado y protegerlo con cifrado robusto.
 
 
+<img width="1920" height="1080" alt="Captura de pantalla (24)" src="https://github.com/user-attachments/assets/2b5f0740-cd0b-45b2-ad13-ba0299c484d7" />
+<img width="1920" height="1080" alt="Captura de pantalla (23)" src="https://github.com/user-attachments/assets/cc40db00-d873-4f00-ba68-8b44560044ae" />
+
+
+  
+
 ¿Qué es HuellaDoc?
 HuellaDoc es una herramienta de análisis forense documental que combina watermarking esteganográfico, hashing criptográfico y cifrado de archivos en una interfaz gráfica unificada. Permite al usuario:
 Insertar una huella invisible (marca de agua a nivel de píxel) en PDFs e imágenes, vinculada a la identidad de un destinatario concreto.
