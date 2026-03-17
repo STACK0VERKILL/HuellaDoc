@@ -1,0 +1,25 @@
+HuellaDoc v2.0
+Sistema de Fingerprinting Forense para Documentos
+Desarrollado por STACK0VERKILL
+
+============================================================
+LICENCIA DE USO
+============================================================
+
+Este software es de uso exclusivo interno y privado.
+Desarrollado por STACK0VERKILL.
+
+TERMINOS DE USO:
+- Este programa puede ser usado libremente por el titular.
+- No esta permitida su redistribucion sin autorizacion.
+- El software se proporciona "tal cual", sin garantias.
+- El autor no se hace responsable del uso indebido.
+
+DESCRIPCION:
+HuellaDoc permite insertar marcas de agua invisibles en
+documentos PDF e imagenes para identificar filtraciones.
+Incluye analisis de metadatos y verificacion de integridad.
+
+============================================================
+(c) STACK0VERKILL - Todos los derechos reservados
+============================================================
